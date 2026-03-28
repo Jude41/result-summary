@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero {
+    width: 100%;
+}
+.profile-card{
+    width: 500px;
+    margin: 40px auto;
+    border: 2px solid black;
+    box-shadow: 0 0 10px;
+    border-radius: 15px;
+}
+.image-container{
+    height: 150px;
+    overflow: hidden;
+}
+.image-container img{
+    width: 100%;
+    height: 200px;
+}
+.header{
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 20%;
+}
+.annual-plan{
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 10%;
+    background-color: #F7F8FD;
+    border-radius: 5px;
+}
+.plan {
+    font-weight: 700;
+}
+button {
+    text-align: center;
+    width: 300px;
+    margin: 5% 20%;
+    border: none;
+    padding: 3% 10%;
+    border-radius: 10px;
+    background-color: #382AE0;
+    color: white;
+
+}
+.profile-card h6 {
+    text-align: center;
+}
+a {
+    color: #382AE0;
+}
+.annual {
+    display: flex;
+    justify-content: space-between;
+}
+.annual_flex {
+    padding: 15px;
+}
+.annual img {
+    padding: 10px;
+}
+.change {
+    padding: 15px;
+}
+.plan_price {
+    padding-top: 15px;
+}
